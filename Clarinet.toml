@@ -1,0 +1,24 @@
+[project]
+name = 'decentralized-social-impact-measurement'
+description = ''
+authors = []
+telemetry = false
+cache_dir = './.cache'
+requirements = []
+[contracts.impact-measurement-engine]
+path = 'contracts/impact-measurement-engine.clar'
+clarity_version = 2
+epoch = 2.5
+
+[contracts.outcome-based-funding-distributor]
+path = 'contracts/outcome-based-funding-distributor.clar'
+clarity_version = 2
+epoch = 2.5
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
