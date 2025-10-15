@@ -1,7 +1,8 @@
+# Development Branch - Smart Contracts Implementation
 [project]
 name = 'decentralized-social-impact-measurement'
-description = ''
-authors = []
+description = 'Impact verification platform measuring social and environmental outcomes with transparent reporting and outcome-based funding'
+authors = ['de67621']
 telemetry = false
 cache_dir = './.cache'
 requirements = []
